@@ -1,0 +1,11 @@
+seed: 42
+
+paths:
+  raw: data/raw
+  interim: data/interim
+  processed: data/processed
+  models: models
+  figures: reports/figures
+
+model:
+  # hyperparameters go here

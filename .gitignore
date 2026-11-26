@@ -1,0 +1,22 @@
+# data and artifacts
+data/**
+!data/**/
+!data/**/.gitkeep
+models/*
+!models/.gitkeep
+reports/figures/*
+!reports/figures/.gitkeep
+
+# environments and secrets
+.venv/
+.env
+__pycache__/
+*.egg-info/
+
+# notebooks (throwaway only; keep the folder)
+.ipynb_checkpoints/
+notebooks/*.ipynb
+!notebooks/.gitkeep
+
+# agent-only probes
+scratch/
